@@ -3,7 +3,7 @@ DARIUS DAMAGE CALCULATOR - HOW TO USE
 ========================================
 
 Made by mack
-GitHub: https://github.com/tiomack
+GitHub: https://github.com/mackenney-dev
 
 Version 1.1 - Fixed with in-game tested values!
 
@@ -171,7 +171,7 @@ FEEDBACK & ISSUES
 ========================================
 
 Found a bug? Damage doesn't match in-game?
-Visit: https://github.com/tiomack
+Visit: https://github.com/mackenney-dev
 
 Please include:
 - Your level and ability ranks

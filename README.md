@@ -21,7 +21,9 @@ Q, W and R are shown with and without Noxian Might.
 
 ## Accuracy
 
-Armor is reduced by percentage penetration first, then lethality. The formulas were checked in the game at level 11 for version 1.1. League of Legends changes often, so later patches can differ.
+Armor is reduced by percentage penetration first, then lethality. The formulas were checked in the game at level 11 for version 1.1. The app matches patch 26.4.
+
+**Known difference:** patch 26.24 lowered Hemorrhage's scaling from 30% to 25% bonus AD per stack, so the bleed shown here is too high. Q, W and R are not affected.
 
 See `Readme.txt` for every formula and a tested example.
 
